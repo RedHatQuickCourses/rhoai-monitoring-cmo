@@ -81,5 +81,5 @@ By the end of this course, you will have dashboards and alerts covering all thre
 
 === Upstream Resources
 
-* https://docs.vllm.ai/en/stable/serving/metrics.html[vLLM -- Production Metrics^]
+* https://docs.vllm.ai/en/stable/usage/metrics/[vLLM -- Production Metrics^]
 * https://docs.nvidia.com/datacenter/dcgm/latest/user-guide/index.html[NVIDIA DCGM User Guide^]

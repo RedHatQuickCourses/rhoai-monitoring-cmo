@@ -193,6 +193,6 @@ Use these metrics for capacity planning:
 
 === Upstream Resources
 
-* https://docs.vllm.ai/en/stable/serving/metrics.html[vLLM Production Metrics^]
+* https://docs.vllm.ai/en/stable/usage/metrics/[vLLM Production Metrics^]
 * https://prometheus.io/docs/concepts/metric_types/[Prometheus Metric Types^]
 * https://prometheus.io/docs/practices/histograms/[Prometheus Histograms and Summaries Best Practices^]

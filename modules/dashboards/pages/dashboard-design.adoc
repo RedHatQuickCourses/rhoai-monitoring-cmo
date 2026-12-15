@@ -203,5 +203,5 @@ Pick a standard window -- `[5m]` is a good default for operational dashboards --
 
 === Upstream Resources
 
-* https://docs.vllm.ai/en/stable/serving/metrics.html[vLLM -- Production Metrics^]
+* https://docs.vllm.ai/en/stable/usage/metrics/[vLLM -- Production Metrics^]
 * https://docs.nvidia.com/datacenter/dcgm/latest/user-guide/index.html[NVIDIA DCGM User Guide^]

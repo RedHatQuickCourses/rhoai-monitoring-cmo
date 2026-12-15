@@ -145,5 +145,5 @@ If this number stays near 100% and `vllm:num_requests_waiting` is climbing, you 
 === Upstream Resources
 
 * https://docs.vllm.ai/en/stable/design/arch_overview.html[vLLM Architecture Overview^]
-* https://docs.vllm.ai/en/stable/serving/metrics.html[vLLM Production Metrics^]
+* https://docs.vllm.ai/en/stable/usage/metrics/[vLLM Production Metrics^]
 * https://blog.vllm.ai/2023/06/20/vllm.html[Efficient Memory Management for Large Language Model Serving with PagedAttention^]
