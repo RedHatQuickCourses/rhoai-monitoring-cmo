@@ -234,5 +234,5 @@ NOTE: AlertmanagerConfig is not part of the lab exercises because it requires a 
 
 * https://prometheus.io/docs/practices/alerting/[Prometheus -- Alerting Best Practices^]
 * https://prometheus.io/docs/alerting/latest/configuration/[Prometheus -- Alertmanager Configuration^]
-* https://docs.vllm.ai/en/stable/serving/metrics.html[vLLM -- Production Metrics^]
+* https://docs.vllm.ai/en/stable/usage/metrics/[vLLM -- Production Metrics^]
 * https://docs.nvidia.com/datacenter/dcgm/latest/user-guide/index.html[NVIDIA DCGM User Guide^]
